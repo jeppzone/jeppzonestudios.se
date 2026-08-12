@@ -10,10 +10,13 @@
 			<div class="experience-row">
 				<span class="experience-date">2023–Present</span>
 				<div>
-					<h3 class="text-white font-medium">Jeppzone Studios</h3>
-					<p class="text-gray-300 text-sm">Freelance</p>
+					<h3 class="text-white font-medium">
+						Stena Line <span class="text-gray-300 font-normal text-sm">via Jeppzone Studios</span>
+					</h3>
+					<p class="text-gray-300 text-sm">Fullstack Developer Consultant</p>
 					<p class="text-gray-200 text-sm mt-2 leading-relaxed">
-						Building and maintaining software for clients across various industries.
+						Continuing to develop and maintain the payment platform, expanding it with new
+						integrations and features. Since 2025, also building a new B2B booking platform.
 					</p>
 				</div>
 			</div>
