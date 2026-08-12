@@ -8,7 +8,6 @@
 		EducationSection,
 		SideProjectsSection,
 		SocialLinksSection,
-		ContentCreationSection,
 		ContactCTASection
 	} from '../components';
 </script>
@@ -24,7 +23,6 @@
 		<WorkExperienceSection />
 		<EducationSection />
 		<SideProjectsSection />
-		<ContentCreationSection />
 		<SocialLinksSection />
 		<ContactCTASection />
 	</main>

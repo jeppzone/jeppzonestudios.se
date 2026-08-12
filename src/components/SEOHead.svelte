@@ -94,37 +94,4 @@
 		}
 	</script>
 
-	<!-- YouTube Channels Structured Data -->
-	<script type="application/ld+json">
-		{
-			"@context": "https://schema.org",
-			"@type": "ItemList",
-			"itemListElement": [
-				{
-					"@type": "VideoObject",
-					"@id": "https://www.youtube.com/@jeppzonegaming",
-					"name": "Jeppzone Gaming",
-					"description": "Gaming content and entertainment by Jesper Olsson Laine",
-					"url": "https://www.youtube.com/@jeppzonegaming",
-					"publisher": {
-						"@type": "Organization",
-						"name": "Jeppzone Studios",
-						"url": "https://jeppzonestudios.se"
-					}
-				},
-				{
-					"@type": "VideoObject",
-					"@id": "https://www.youtube.com/@jeppzonelifestyle",
-					"name": "Jeppzone Lifestyle",
-					"description": "Lifestyle content and personal development by Jesper Olsson Laine",
-					"url": "https://www.youtube.com/@jeppzonelifestyle",
-					"publisher": {
-						"@type": "Organization",
-						"name": "Jeppzone Studios",
-						"url": "https://jeppzonestudios.se"
-					}
-				}
-			]
-		}
-	</script>
 </svelte:head>

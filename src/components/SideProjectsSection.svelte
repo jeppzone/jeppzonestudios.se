@@ -66,6 +66,7 @@
 					</h3>
 					<p class="text-gray-300 text-sm mt-1">
 						Marketplace for Swedish handicraft. Buy handmade products directly from the makers.
+						One of four cofounders.
 					</p>
 				</div>
 				<span class="text-gray-400 group-hover:text-blue-400 transition-colors text-lg leading-none shrink-0">↗</span>

@@ -6,5 +6,4 @@ export { default as WorkExperienceSection } from './WorkExperienceSection.svelte
 export { default as EducationSection } from './EducationSection.svelte';
 export { default as SideProjectsSection } from './SideProjectsSection.svelte';
 export { default as SocialLinksSection } from './SocialLinksSection.svelte';
-export { default as ContentCreationSection } from './ContentCreationSection.svelte';
 export { default as ContactCTASection } from './ContactCTASection.svelte';
