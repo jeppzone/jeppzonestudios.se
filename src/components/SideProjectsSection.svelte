@@ -53,6 +53,23 @@
 				</div>
 				<span class="text-gray-400 group-hover:text-blue-400 transition-colors text-lg leading-none shrink-0">↗</span>
 			</a>
+
+			<a
+				href="https://formtorget.se"
+				rel="noopener noreferrer"
+				class="group flex items-start justify-between gap-6 py-5"
+				aria-label="formtorget.se — Marketplace for Swedish Handicraft"
+			>
+				<div>
+					<h3 class="text-white font-medium group-hover:text-blue-400 transition-colors">
+						formtorget.se
+					</h3>
+					<p class="text-gray-300 text-sm mt-1">
+						Marketplace for Swedish handicraft. Buy handmade products directly from the makers.
+					</p>
+				</div>
+				<span class="text-gray-400 group-hover:text-blue-400 transition-colors text-lg leading-none shrink-0">↗</span>
+			</a>
 		</div>
 	</div>
 </section>
