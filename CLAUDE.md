@@ -27,4 +27,4 @@ This is a **SvelteKit personal portfolio site** for Jeppzone Studios, deployed a
 
 **SEO routes:** `/sitemap.xml` and `/robots.txt` are SvelteKit server endpoints under `src/routes/`.
 
-**Adapter:** `adapter-auto` with `nodejs20.x` runtime target.
+**Adapter:** `adapter-auto` with `nodejs24.x` runtime target.
