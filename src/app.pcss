@@ -1,58 +1,105 @@
-@import '@fontsource/inter/300.css';
-@import '@fontsource/inter/400.css';
-@import '@fontsource/inter/500.css';
-@import '@fontsource/inter/600.css';
-@import '@fontsource/inter/700.css';
-@import '@fontsource/inter/800.css';
-@import '@fontsource/inter/900.css';
+@import '@fontsource/overpass/400.css';
+@import '@fontsource/overpass/600.css';
+@import '@fontsource/overpass/800.css';
+@import '@fontsource/overpass/900.css';
+@import '@fontsource/overpass-mono/400.css';
+@import '@fontsource/overpass-mono/600.css';
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root {
-	--font-mono: 'Inter Variable', 'Fira Mono', monospace;
-	color: white;
+	color-scheme: light;
+	scroll-padding-top: 5rem;
 }
 
 body {
 	min-height: 100vh;
 	margin: 0;
-	color: white;
-	font-family: 'Inter', sans-serif;
+	@apply bg-ground text-ink font-sans;
 	overflow-x: hidden;
 	-webkit-font-smoothing: antialiased;
 	-moz-osx-font-smoothing: grayscale;
+	font-feature-settings: 'tnum' 1;
 }
 
-/* Shared utility */
-.section-label {
-	font-size: 0.7rem;
-	text-transform: uppercase;
-	letter-spacing: 0.15em;
-	color: rgb(156 163 175);
-	margin-bottom: 2rem;
+::selection {
+	@apply bg-line-yellow text-ink;
 }
 
-/* Custom Scrollbar */
-::-webkit-scrollbar {
-	width: 6px;
+:focus-visible {
+	outline: 3px solid theme('colors.ink');
+	outline-offset: 3px;
+	border-radius: 4px;
 }
 
-::-webkit-scrollbar-track {
-	background: transparent;
+a {
+	text-underline-offset: 0.2em;
+	text-decoration-thickness: 2px;
 }
 
-::-webkit-scrollbar-thumb {
-	background: rgba(255, 255, 255, 0.1);
-	border-radius: 3px;
+/* Route sign used as every section heading; the section's line leaves from it */
+.line-sign {
+	@apply inline-flex items-center gap-3 rounded-lg py-1 pl-1 pr-4 text-2xl sm:text-3xl font-black tracking-tight text-white;
 }
 
-::-webkit-scrollbar-thumb:hover {
-	background: rgba(255, 255, 255, 0.2);
+/* Line number, shared by the nav legend and the section signs */
+.line-num {
+	@apply inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-base font-black leading-none tracking-normal;
+	padding-top: 0.15em;
 }
 
-/* Reduced motion preferences */
+.line-sign .line-num {
+	@apply h-8 w-8 bg-white text-lg text-ink;
+}
+
+/* The one solid ink element: the terminus sign, always a mailto */
+.terminus-sign {
+	@apply inline-flex items-center gap-5 rounded-xl bg-ink px-6 py-4 text-xl font-extrabold leading-tight text-white;
+}
+
+.terminus-sign > span {
+	@apply underline decoration-transparent decoration-[3px] transition-colors;
+}
+
+.terminus-sign:hover > span {
+	@apply decoration-line-yellow;
+}
+
+.terminus-sign svg {
+	@apply h-6 w-6 shrink-0 text-line-yellow transition-transform;
+}
+
+.terminus-sign:hover svg {
+	@apply translate-x-1;
+}
+
+/* Vertical line with identical stops; set --line on the list */
+.route {
+	@apply relative;
+}
+
+.route::before {
+	content: '';
+	@apply absolute top-0 bottom-0 w-3 rounded-full;
+	left: 0.875rem;
+	background: var(--line);
+}
+
+.route > li {
+	@apply relative pl-14;
+}
+
+.route > li::before {
+	content: '';
+	@apply absolute left-0 top-0 h-10 w-10 rounded-full border-[7px] border-ink bg-white;
+}
+
+html {
+	scrollbar-color: theme('colors.ink-soft') theme('colors.ground');
+}
+
 @media (prefers-reduced-motion: reduce) {
 	* {
 		animation-duration: 0.01ms !important;

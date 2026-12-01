@@ -1,42 +1,36 @@
-<section
-	id="technologies"
-	class="py-16 sm:py-20 border-t border-white/10 px-2 sm:px-0"
-	aria-labelledby="technologies-title"
->
-	<div class="max-w-3xl">
-		<p id="technologies-title" class="section-label">Stack</p>
+<section id="technologies" class="pt-24 sm:pt-32" aria-labelledby="technologies-title">
+	<h2 id="technologies-title" class="line-sign bg-line-green"><span class="line-num">1</span>Stack</h2>
 
-		<div class="space-y-4">
-			<div class="stack-row">
-				<span class="stack-category">Backend</span>
-				<span class="stack-items">C# .NET, Node.js, Python</span>
-			</div>
-			<div class="stack-row">
-				<span class="stack-category">Frontend</span>
-				<span class="stack-items">Svelte, React, Tailwind CSS</span>
-			</div>
-			<div class="stack-row">
-				<span class="stack-category">DevOps</span>
-				<span class="stack-items">Docker, Kubernetes, Azure</span>
-			</div>
-			<div class="stack-row">
-				<span class="stack-category">Data</span>
-				<span class="stack-items">SQL Server, Elasticsearch, Redis</span>
-			</div>
-		</div>
-	</div>
+	<ol class="route pt-12 space-y-9 [--line:theme(colors.line-green)]">
+		<li class="stack-row">
+			<h3 class="stack-category">Backend</h3>
+			<p class="stack-items">C# .NET, Node.js, Python</p>
+		</li>
+		<li class="stack-row">
+			<h3 class="stack-category">Frontend</h3>
+			<p class="stack-items">Svelte, React, Tailwind CSS</p>
+		</li>
+		<li class="stack-row">
+			<h3 class="stack-category">DevOps</h3>
+			<p class="stack-items">Docker, Kubernetes, Azure</p>
+		</li>
+		<li class="stack-row">
+			<h3 class="stack-category">Data</h3>
+			<p class="stack-items">SQL Server, Elasticsearch, Redis</p>
+		</li>
+	</ol>
 </section>
 
 <style>
 	.stack-row {
-		@apply flex flex-col sm:flex-row gap-1 sm:gap-0;
+		@apply flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-0 pt-1;
 	}
 
 	.stack-category {
-		@apply text-gray-300 text-sm sm:w-28 shrink-0;
+		@apply font-semibold text-ink-soft sm:w-40 shrink-0;
 	}
 
 	.stack-items {
-		@apply text-white text-sm;
+		@apply text-xl sm:text-2xl font-extrabold tracking-tight;
 	}
 </style>

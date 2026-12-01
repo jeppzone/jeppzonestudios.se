@@ -1,63 +1,63 @@
-<section
-	id="experience"
-	class="py-16 sm:py-20 border-t border-white/10 px-2 sm:px-0"
-	aria-labelledby="experience-title"
->
-	<div class="max-w-3xl">
-		<p id="experience-title" class="section-label">Experience</p>
+<section id="experience" class="pt-24 sm:pt-32" aria-labelledby="experience-title">
+	<h2 id="experience-title" class="line-sign bg-line-red"><span class="line-num">2</span>Experience</h2>
 
-		<div class="space-y-10">
-			<div class="experience-row">
-				<span class="experience-date">2023–Present</span>
-				<div>
-					<h3 class="text-white font-medium">
-						Stena Line <span class="text-gray-300 font-normal text-sm">via Jeppzone Studios</span>
-					</h3>
-					<p class="text-gray-300 text-sm">Fullstack Developer Consultant</p>
-					<p class="text-gray-200 text-sm mt-2 leading-relaxed">
-						Continuing to develop and maintain the payment platform, expanding it with new
-						integrations and features. Since 2025, also building a new B2B booking platform.
-					</p>
-				</div>
-			</div>
+	<ol class="route pt-12 space-y-14 [--line:theme(colors.line-red)]">
+		<li class="pt-1">
+			<p class="date">2023–Present</p>
+			<h3 class="employer">
+				Stena Line <span class="via">via Jeppzone Studios</span>
+			</h3>
+			<p class="role">Fullstack Developer Consultant</p>
+			<p class="summary">
+				Continuing to develop and maintain the payment platform, expanding it with new integrations
+				and features. Since 2025, also building a new B2B booking platform.
+			</p>
+		</li>
 
-			<div class="experience-row">
-				<span class="experience-date">2021–2023</span>
-				<div>
-					<h3 class="text-white font-medium">
-						Stena Line <span class="text-gray-300 font-normal text-sm">via Cygni</span>
-					</h3>
-					<p class="text-gray-300 text-sm">Fullstack Developer Consultant</p>
-					<p class="text-gray-200 text-sm mt-2 leading-relaxed">
-						Architected and built a modern payment platform using .NET, React and SQL Server,
-						deployed on OpenShift with a microservices architecture.
-					</p>
-				</div>
-			</div>
+		<li class="pt-1">
+			<p class="date">2021–2023</p>
+			<h3 class="employer">
+				Stena Line <span class="via">via Cygni</span>
+			</h3>
+			<p class="role">Fullstack Developer Consultant</p>
+			<p class="summary">
+				Architected and built a modern payment platform using .NET, React and SQL Server, deployed
+				on OpenShift with a microservices architecture.
+			</p>
+		</li>
 
-			<div class="experience-row">
-				<span class="experience-date">2018–2021</span>
-				<div>
-					<h3 class="text-white font-medium">
-						Volvo Cars <span class="text-gray-300 font-normal text-sm">via Cygni</span>
-					</h3>
-					<p class="text-gray-300 text-sm">Fullstack Developer Consultant</p>
-					<p class="text-gray-200 text-sm mt-2 leading-relaxed">
-						Built a high-performance internal search engine using .NET and Elasticsearch,
-						hosted on AWS EKS.
-					</p>
-				</div>
-			</div>
-		</div>
-	</div>
+		<li class="pt-1">
+			<p class="date">2018–2020</p>
+			<h3 class="employer">
+				Volvo Cars <span class="via">via Cygni</span>
+			</h3>
+			<p class="role">Fullstack Developer Consultant</p>
+			<p class="summary">
+				Built a high-performance internal search engine using .NET and Elasticsearch, hosted on AWS
+				EKS.
+			</p>
+		</li>
+	</ol>
 </section>
 
 <style>
-	.experience-row {
-		@apply flex flex-col sm:flex-row gap-2 sm:gap-8;
+	.date {
+		@apply font-mono text-sm text-ink-soft;
 	}
 
-	.experience-date {
-		@apply text-gray-400 text-sm shrink-0 sm:w-28 pt-0.5;
+	.employer {
+		@apply mt-1 text-2xl sm:text-3xl font-black tracking-tight;
+	}
+
+	.via {
+		@apply text-lg font-semibold tracking-normal text-ink-soft;
+	}
+
+	.role {
+		@apply font-semibold;
+	}
+
+	.summary {
+		@apply mt-3 max-w-[65ch] text-lg leading-relaxed;
 	}
 </style>

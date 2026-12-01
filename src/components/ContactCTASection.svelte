@@ -1,5 +1,5 @@
-<footer class="py-10 border-t border-white/5 px-2 sm:px-0">
-	<div class="max-w-3xl">
-		<p class="text-gray-400 text-xs">© {new Date().getFullYear()} Jeppzone Studios</p>
+<footer class="border-t-2 border-ink">
+	<div class="mx-auto max-w-7xl px-4 sm:px-8 lg:px-12 py-8">
+		<p class="text-sm text-ink-soft">© {new Date().getFullYear()} Jeppzone Studios</p>
 	</div>
 </footer>

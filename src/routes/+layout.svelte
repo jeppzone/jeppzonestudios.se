@@ -3,72 +3,67 @@
 
 	let mobileMenuOpen = false;
 
-	function toggleMobileMenu() {
-		mobileMenuOpen = !mobileMenuOpen;
-	}
-
-	function closeMobileMenu() {
-		mobileMenuOpen = false;
-	}
+	const lines = [
+		{ href: '#technologies', label: 'Stack', color: 'bg-line-green text-white' },
+		{ href: '#experience', label: 'Experience', color: 'bg-line-red text-white' },
+		{ href: '#education', label: 'Education', color: 'bg-line-purple text-white' },
+		{ href: '#projects', label: 'Projects', color: 'bg-line-blue text-white' },
+		{ href: '#contact', label: 'Contact', color: 'bg-line-yellow text-ink' }
+	];
 </script>
 
-<header class="fixed top-0 left-0 right-0 z-50 border-b border-white/5 bg-black/40 backdrop-blur-md">
-	<nav class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl lg:max-w-7xl py-4">
-		<div class="flex items-center justify-between">
-			<a href="/" class="flex items-center gap-2.5 group">
-				<img src="/favicon.ico" alt="" class="w-7 h-7 rounded-lg" />
-				<span class="text-white text-sm font-medium group-hover:text-gray-300 transition-colors">
-					Jeppzone Studios
-				</span>
-			</a>
+<header class="fixed top-0 left-0 right-0 z-50 border-b-2 border-ink bg-ground">
+	<nav class="mx-auto max-w-7xl px-4 sm:px-8 lg:px-12 h-16 flex items-center justify-between">
+		<a href="/" class="flex items-center gap-2.5 font-extrabold text-lg tracking-tight">
+			<img src="/favicon.ico" alt="" class="w-7 h-7 rounded-md" />
+			Jeppzone Studios
+		</a>
 
-			<div class="hidden lg:flex items-center gap-8">
-				<a href="#about" class="nav-link">About</a>
-				<a href="#technologies" class="nav-link">Tech</a>
-				<a href="#experience" class="nav-link">Experience</a>
-				<a href="#contact" class="nav-link">Contact</a>
-			</div>
+		<ul class="hidden lg:flex items-center gap-7">
+			{#each lines as line, i}
+				<li>
+					<a href={line.href} class="legend-link">
+						<span class="line-num {line.color}" aria-hidden="true">{i + 1}</span>
+						{line.label}
+					</a>
+				</li>
+			{/each}
+		</ul>
 
-			<button
-				class="lg:hidden w-9 h-9 flex items-center justify-center text-gray-300 hover:text-white transition-colors"
-				on:click={toggleMobileMenu}
-				aria-label="Toggle menu"
-			>
+		<button
+			class="lg:hidden w-10 h-10 -mr-2 flex items-center justify-center"
+			on:click={() => (mobileMenuOpen = !mobileMenuOpen)}
+			aria-label="Toggle menu"
+			aria-expanded={mobileMenuOpen}
+		>
+			<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
 				{#if mobileMenuOpen}
-					<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
-					</svg>
+					<path stroke-linecap="round" d="M6 18L18 6M6 6l12 12" />
 				{:else}
-					<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-					</svg>
+					<path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" />
 				{/if}
-			</button>
-		</div>
-
-		{#if mobileMenuOpen}
-			<div class="lg:hidden mt-3 py-3 border-t border-white/10">
-				<div class="flex flex-col gap-1">
-					<a href="#about" class="mobile-nav-link" on:click={closeMobileMenu}>About</a>
-					<a href="#technologies" class="mobile-nav-link" on:click={closeMobileMenu}>Tech</a>
-					<a href="#experience" class="mobile-nav-link" on:click={closeMobileMenu}>Experience</a>
-					<a href="#contact" class="mobile-nav-link" on:click={closeMobileMenu}>Contact</a>
-				</div>
-			</div>
-		{/if}
+			</svg>
+		</button>
 	</nav>
+
+	{#if mobileMenuOpen}
+		<ul class="lg:hidden border-t-2 border-ink px-4 sm:px-8 py-3">
+			{#each lines as line, i}
+				<li>
+					<a href={line.href} class="legend-link py-3" on:click={() => (mobileMenuOpen = false)}>
+						<span class="line-num {line.color}" aria-hidden="true">{i + 1}</span>
+						{line.label}
+					</a>
+				</li>
+			{/each}
+		</ul>
+	{/if}
 </header>
 
-<main>
-	<slot />
-</main>
+<slot />
 
 <style>
-	.nav-link {
-		@apply text-gray-300 hover:text-white transition-colors text-sm;
-	}
-
-	.mobile-nav-link {
-		@apply block text-gray-300 hover:text-white transition-colors py-2 px-1 text-sm;
+	.legend-link {
+		@apply flex items-center gap-2.5 font-semibold hover:underline;
 	}
 </style>

@@ -1,5 +1,4 @@
 export { default as SEOHead } from './SEOHead.svelte';
-export { default as AnimatedBackground } from './AnimatedBackground.svelte';
 export { default as HeroSection } from './HeroSection.svelte';
 export { default as TechnologiesSection } from './TechnologiesSection.svelte';
 export { default as WorkExperienceSection } from './WorkExperienceSection.svelte';

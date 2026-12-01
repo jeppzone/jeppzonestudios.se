@@ -7,7 +7,7 @@
 	/>
 	<meta
 		name="description"
-		content="Experienced freelance software developer in Gothenburg with 6+ years of expertise in C# .NET, Svelte, Kubernetes, and Azure. Full-stack development, cloud solutions, and modern web applications. Contact Jesper Olsson Laine for your software development needs."
+		content="Experienced freelance software developer in Gothenburg with 8 years of expertise in C# .NET, Svelte, Kubernetes, and Azure. Full-stack development, cloud solutions, and modern web applications. Contact Jesper Olsson Laine for your software development needs."
 	/>
 
 	<!-- Keywords -->
@@ -34,7 +34,7 @@
 	/>
 	<meta
 		property="og:description"
-		content="Experienced freelance software developer in Gothenburg with 6+ years of expertise in C# .NET, Svelte, Kubernetes, and Azure. Full-stack development, cloud solutions, and modern web applications."
+		content="Experienced freelance software developer in Gothenburg with 8 years of expertise in C# .NET, Svelte, Kubernetes, and Azure. Full-stack development, cloud solutions, and modern web applications."
 	/>
 	<meta property="og:site_name" content="Jeppzone Studios" />
 	<meta property="og:locale" content="en_US" />
@@ -50,7 +50,7 @@
 	/>
 	<meta
 		name="twitter:description"
-		content="Experienced freelance software developer in Gothenburg with 6+ years of expertise in C# .NET, Svelte, Kubernetes, and Azure. Full-stack development, cloud solutions, and modern web applications."
+		content="Experienced freelance software developer in Gothenburg with 8 years of expertise in C# .NET, Svelte, Kubernetes, and Azure. Full-stack development, cloud solutions, and modern web applications."
 	/>
 	<meta name="twitter:image" content="https://jeppzonestudios.se/profile.jpg" />
 	<meta name="twitter:image:alt" content="Jesper Olsson Laine - Freelance Software Developer" />
@@ -90,7 +90,7 @@
 				"SQL Server",
 				"Elasticsearch"
 			],
-			"description": "Experienced freelance software developer in Gothenburg with 6+ years of expertise in C# .NET, Svelte, Kubernetes, and Azure. Full-stack development, cloud solutions, and modern web applications."
+			"description": "Experienced freelance software developer in Gothenburg with 8 years of expertise in C# .NET, Svelte, Kubernetes, and Azure. Full-stack development, cloud solutions, and modern web applications."
 		}
 	</script>
 

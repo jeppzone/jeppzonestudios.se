@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T10:16:56+00:00",
+  "title": "Design System: Jeppzone Studios",
+  "extensions": {
+    "colorMeta": {
+      "line-red": {
+        "role": "primary",
+        "displayName": "Experience Red",
+        "canonical": "oklch(56.7% 0.218 29.2)",
+        "tonalRamp": [
+          "oklch(15% 0.033 29.2)",
+          "oklch(26% 0.100 29.2)",
+          "oklch(37% 0.168 29.2)",
+          "oklch(48% 0.218 29.2)",
+          "oklch(59% 0.218 29.2)",
+          "oklch(70% 0.218 29.2)",
+          "oklch(82% 0.131 29.2)",
+          "oklch(95% 0.036 29.2)"
+        ]
+      },
+      "line-green": {
+        "role": "secondary",
+        "displayName": "Stack Green",
+        "canonical": "oklch(51.1% 0.117 159.1)",
+        "tonalRamp": [
+          "oklch(15% 0.018 159.1)",
+          "oklch(26% 0.053 159.1)",
+          "oklch(37% 0.090 159.1)",
+          "oklch(48% 0.117 159.1)",
+          "oklch(59% 0.117 159.1)",
+          "oklch(70% 0.117 159.1)",
+          "oklch(82% 0.070 159.1)",
+          "oklch(95% 0.019 159.1)"
+        ]
+      },
+      "line-purple": {
+        "role": "secondary",
+        "displayName": "Education Purple",
+        "canonical": "oklch(45.5% 0.147 313.5)",
+        "tonalRamp": [
+          "oklch(15% 0.022 313.5)",
+          "oklch(26% 0.067 313.5)",
+          "oklch(37% 0.113 313.5)",
+          "oklch(48% 0.147 313.5)",
+          "oklch(59% 0.147 313.5)",
+          "oklch(70% 0.147 313.5)",
+          "oklch(82% 0.088 313.5)",
+          "oklch(95% 0.024 313.5)"
+        ]
+      },
+      "line-blue": {
+        "role": "secondary",
+        "displayName": "Projects Blue",
+        "canonical": "oklch(50.8% 0.185 258.4)",
+        "tonalRamp": [
+          "oklch(15% 0.028 258.4)",
+          "oklch(26% 0.085 258.4)",
+          "oklch(37% 0.143 258.4)",
+          "oklch(48% 0.185 258.4)",
+          "oklch(59% 0.185 258.4)",
+          "oklch(70% 0.185 258.4)",
+          "oklch(82% 0.111 258.4)",
+          "oklch(95% 0.031 258.4)"
+        ]
+      },
+      "line-yellow": {
+        "role": "tertiary",
+        "displayName": "Contact Yellow",
+        "canonical": "oklch(84.6% 0.172 85.3)",
+        "tonalRamp": [
+          "oklch(15% 0.026 85.3)",
+          "oklch(26% 0.079 85.3)",
+          "oklch(37% 0.133 85.3)",
+          "oklch(48% 0.172 85.3)",
+          "oklch(59% 0.172 85.3)",
+          "oklch(70% 0.172 85.3)",
+          "oklch(82% 0.103 85.3)",
+          "oklch(95% 0.029 85.3)"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Signage White Ground",
+        "canonical": "oklch(96.5% 0.005 117.9)",
+        "tonalRamp": [
+          "oklch(15% 0.005 117.9)",
+          "oklch(26% 0.005 117.9)",
+          "oklch(37% 0.005 117.9)",
+          "oklch(48% 0.005 117.9)",
+          "oklch(59% 0.005 117.9)",
+          "oklch(70% 0.005 117.9)",
+          "oklch(82% 0.005 117.9)",
+          "oklch(95% 0.005 117.9)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Terminus Ink",
+        "canonical": "oklch(20.8% 0.007 258.4)",
+        "tonalRamp": [
+          "oklch(15% 0.007 258.4)",
+          "oklch(26% 0.007 258.4)",
+          "oklch(37% 0.007 258.4)",
+          "oklch(48% 0.007 258.4)",
+          "oklch(59% 0.007 258.4)",
+          "oklch(70% 0.007 258.4)",
+          "oklch(82% 0.007 258.4)",
+          "oklch(95% 0.007 258.4)"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Timetable Grey",
+        "canonical": "oklch(42.5% 0.012 252.9)",
+        "tonalRamp": [
+          "oklch(15% 0.012 252.9)",
+          "oklch(26% 0.012 252.9)",
+          "oklch(37% 0.012 252.9)",
+          "oklch(48% 0.012 252.9)",
+          "oklch(59% 0.012 252.9)",
+          "oklch(70% 0.012 252.9)",
+          "oklch(82% 0.012 252.9)",
+          "oklch(95% 0.012 252.9)"
+        ]
+      },
+      "signal-white": {
+        "role": "neutral",
+        "displayName": "Signal White",
+        "canonical": "oklch(100% 0 0)",
+        "tonalRamp": [
+          "oklch(15% 0.000 0.0)",
+          "oklch(26% 0.000 0.0)",
+          "oklch(37% 0.000 0.0)",
+          "oklch(48% 0.000 0.0)",
+          "oklch(59% 0.000 0.0)",
+          "oklch(70% 0.000 0.0)",
+          "oklch(82% 0.000 0.0)",
+          "oklch(95% 0.000 0.0)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The hero name only; 3.4rem / 6rem (640px) / 8.5rem (1280px)."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Route-sign section headings; 1.5rem on phones. Also the large contact email voice."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Employer, degree and project names at each stop."
+      },
+      "station": {
+        "displayName": "Station",
+        "purpose": "Hero station names, brand wordmark, contact links, stack items (larger)."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Hero introduction only; 1.25rem on phones, max 36rem."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Role summaries and project descriptions, max 65ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Nav legend, role titles, institutions, stack categories."
+      },
+      "date": {
+        "displayName": "Date",
+        "purpose": "Overpass Mono; dates and year ranges only, in Timetable Grey."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "line-draw",
+        "value": "1.1s cubic-bezier(0.16, 1, 0.3, 1) both",
+        "purpose": "Hero red line draws in once on load via clip-path, starting with its first 28% already drawn (draw-across on 768px+, draw-down on phones)."
+      },
+      {
+        "name": "hover-shift",
+        "value": "150ms cubic-bezier(0.4, 0, 0.2, 1)",
+        "purpose": "Arrow nudges and underline colour changes on the terminus sign and project links."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "prefers-reduced-motion collapses all animation and transition durations."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Line Legend Nav",
+      "kind": "nav",
+      "refersTo": "nav-header",
+      "description": "Fixed header that doubles as the map legend: wordmark left, numbered line badges right.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\" class=\"ds-nav-brand\">Jeppzone Studios</a><ul class=\"ds-nav-list\"><li><a href=\"#\" class=\"ds-nav-link\"><span class=\"ds-nav-badge\" style=\"background:#007A4D;color:#fff\">1</span>Stack</a></li><li><a href=\"#\" class=\"ds-nav-link\"><span class=\"ds-nav-badge\" style=\"background:#D91F16;color:#fff\">2</span>Experience</a></li><li><a href=\"#\" class=\"ds-nav-link\"><span class=\"ds-nav-badge\" style=\"background:#73378F;color:#fff\">3</span>Education</a></li><li><a href=\"#\" class=\"ds-nav-link\"><span class=\"ds-nav-badge\" style=\"background:#0A5FCC;color:#fff\">4</span>Projects</a></li><li><a href=\"#\" class=\"ds-nav-link\"><span class=\"ds-nav-badge\" style=\"background:#FFC20E;color:#16181B\">5</span>Contact</a></li></ul></nav>",
+      "css": ".ds-nav { font-family: Overpass, system-ui, sans-serif; display:flex; align-items:center; justify-content:space-between; height:64px; padding:0 48px; background:#F3F4F0; color:#16181B; border-bottom:2px solid #16181B; } .ds-nav-brand { font-weight:800; font-size:1.125rem; letter-spacing:-0.025em; color:inherit; text-decoration:none; } .ds-nav-list { display:flex; gap:28px; list-style:none; margin:0; padding:0; } .ds-nav-link { display:flex; align-items:center; gap:10px; font-weight:600; color:inherit; text-decoration:none; text-underline-offset:0.2em; text-decoration-thickness:2px; } .ds-nav-link:hover { text-decoration:underline; } .ds-nav-link:focus-visible { outline:3px solid #16181B; outline-offset:3px; border-radius:4px; } .ds-nav-badge { display:inline-flex; align-items:center; justify-content:center; width:28px; height:28px; padding-top:0.15em; border-radius:6px; font-weight:900; font-size:1rem; line-height:1; }"
+    },
+    {
+      "name": "Line Badge",
+      "kind": "chip",
+      "refersTo": "line-badge",
+      "description": "28px rounded-square line number; white on line colours, ink on yellow.",
+      "html": "<span class=\"ds-badge\">2</span> <span class=\"ds-badge ds-badge-yellow\">5</span>",
+      "css": ".ds-badge { font-family: Overpass, system-ui, sans-serif; display:inline-flex; align-items:center; justify-content:center; width:28px; height:28px; padding-top:0.15em; border-radius:6px; background:#D91F16; color:#fff; font-weight:900; font-size:1rem; line-height:1; } .ds-badge-yellow { background:#FFC20E; color:#16181B; }"
+    },
+    {
+      "name": "Route Sign",
+      "kind": "custom",
+      "refersTo": "line-sign-red",
+      "description": "Section heading: line-coloured sign with a white number badge; the line leaves from it.",
+      "html": "<h2 class=\"ds-sign\"><span class=\"ds-sign-num\">2</span>Experience</h2> <h2 class=\"ds-sign ds-sign-yellow\"><span class=\"ds-sign-num\">5</span>Contact</h2>",
+      "css": ".ds-sign { font-family: Overpass, system-ui, sans-serif; display:inline-flex; align-items:center; gap:12px; margin:0 0 12px; padding:4px 16px 4px 4px; border-radius:8px; background:#D91F16; color:#fff; font-size:1.875rem; font-weight:900; letter-spacing:-0.025em; line-height:1.2; } .ds-sign-yellow { background:#FFC20E; color:#16181B; } .ds-sign-num { display:inline-flex; align-items:center; justify-content:center; width:32px; height:32px; padding-top:0.15em; border-radius:6px; background:#fff; color:#16181B; font-size:1.125rem; line-height:1; letter-spacing:0; }"
+    },
+    {
+      "name": "Terminus Sign",
+      "kind": "button",
+      "refersTo": "terminus-sign",
+      "description": "The one solid ink object and the primary action; always a mailto.",
+      "html": "<a href=\"#\" class=\"ds-terminus\"><span>Now: open to new projects</span><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.75\" aria-hidden=\"true\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M5 12h14m-6-6 6 6-6 6\"/></svg></a>",
+      "css": ".ds-terminus { font-family: Overpass, system-ui, sans-serif; display:inline-flex; align-items:center; gap:20px; padding:16px 24px; border-radius:12px; background:#16181B; color:#fff; font-size:1.25rem; font-weight:800; line-height:1.25; text-decoration:none; } .ds-terminus span { text-decoration:underline; text-decoration-color:transparent; text-decoration-thickness:3px; text-underline-offset:0.2em; transition:text-decoration-color 150ms cubic-bezier(0.4,0,0.2,1); } .ds-terminus:hover span { text-decoration-color:#FFC20E; } .ds-terminus svg { width:24px; height:24px; flex-shrink:0; color:#FFC20E; transition:transform 150ms cubic-bezier(0.4,0,0.2,1); } .ds-terminus:hover svg { transform:translateX(4px); } .ds-terminus:focus-visible { outline:3px solid #16181B; outline-offset:3px; }"
+    },
+    {
+      "name": "Route Stop List",
+      "kind": "custom",
+      "refersTo": "route-stop",
+      "description": "Vertical 12px line in the section colour with identical white, ink-ringed stops.",
+      "html": "<ol class=\"ds-route\"><li><p class=\"ds-route-date\">2023–Present</p><h3 class=\"ds-route-name\">Stena Line <span class=\"ds-route-via\">via Jeppzone Studios</span></h3><p class=\"ds-route-role\">Fullstack Developer Consultant</p></li><li><p class=\"ds-route-date\">2018–2021</p><h3 class=\"ds-route-name\">Volvo Cars <span class=\"ds-route-via\">via Cygni</span></h3><p class=\"ds-route-role\">Fullstack Developer Consultant</p></li></ol>",
+      "css": ".ds-route { font-family: Overpass, system-ui, sans-serif; position:relative; list-style:none; margin:0; padding:0; color:#16181B; } .ds-route::before { content:\"\"; position:absolute; top:0; bottom:0; left:14px; width:12px; border-radius:9999px; background:#D91F16; } .ds-route > li { position:relative; padding:4px 0 0 56px; } .ds-route > li + li { margin-top:40px; } .ds-route > li::before { content:\"\"; position:absolute; left:0; top:0; width:40px; height:40px; box-sizing:border-box; border-radius:9999px; border:7px solid #16181B; background:#fff; } .ds-route-date { font-family: 'Overpass Mono', ui-monospace, monospace; margin:0; font-size:0.875rem; color:#4A4F55; } .ds-route-name { margin:4px 0 0; font-size:1.875rem; font-weight:900; letter-spacing:-0.025em; } .ds-route-via { font-size:1.125rem; font-weight:600; letter-spacing:0; color:#4A4F55; } .ds-route-role { margin:0; font-weight:600; }"
+    },
+    {
+      "name": "Project Link",
+      "kind": "card",
+      "refersTo": "title",
+      "description": "A whole stop as a link; title turns Projects Blue and the arrow nudges on hover.",
+      "html": "<a href=\"#\" class=\"ds-project\"><h3 class=\"ds-project-title\">PickemSZN<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.75\" aria-hidden=\"true\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M7 17 17 7M9 7h8v8\"/></svg></h3><p class=\"ds-project-text\">NFL pick'em platform. Compete with friends across the season.</p></a>",
+      "css": ".ds-project { font-family: Overpass, system-ui, sans-serif; display:block; max-width:65ch; color:#16181B; text-decoration:none; } .ds-project-title { display:flex; align-items:center; gap:8px; margin:0; font-size:1.5rem; font-weight:900; letter-spacing:-0.025em; text-underline-offset:0.2em; text-decoration-thickness:2px; } .ds-project-title svg { width:20px; height:20px; flex-shrink:0; transition:transform 150ms cubic-bezier(0.4,0,0.2,1); } .ds-project:hover .ds-project-title { color:#0A5FCC; text-decoration:underline; } .ds-project:hover svg { transform:translate(2px,-2px); } .ds-project:focus-visible { outline:3px solid #16181B; outline-offset:3px; border-radius:4px; } .ds-project-text { margin:4px 0 0; font-size:1.125rem; line-height:1.625; }"
+    },
+    {
+      "name": "Email Address",
+      "kind": "custom",
+      "refersTo": "headline",
+      "description": "Large contact address with a 5px yellow underline that turns ink on hover.",
+      "html": "<a href=\"#\" class=\"ds-email\">jesper@jeppzonestudios.se</a>",
+      "css": ".ds-email { font-family: Overpass, system-ui, sans-serif; font-size:3rem; font-weight:900; letter-spacing:-0.03em; color:#16181B; text-decoration:underline; text-decoration-color:#FFC20E; text-decoration-thickness:5px; text-underline-offset:0.15em; } .ds-email:hover { text-decoration-color:#16181B; } .ds-email:focus-visible { outline:3px solid #16181B; outline-offset:3px; border-radius:4px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Tram Line",
+    "overview": "The whole page is one transit network diagram printed on cool signage white. A career reads as a route: dates are stops, employers are stations, side projects split off as a branch line, and the route ends at a solid ink terminus sign that is always the email action. Every section is a line with its own colour and number, announced by a route sign and carried down the page by a thick rounded stroke with identical white stops ringed in ink.\n\nThe system is flat, bright and typographic. Overpass, a highway-signage grotesk, does all the speaking at heavy weights; Overpass Mono marks dates like a timetable. Density is generous between sections and tight inside a stop, so the diagram reads at a glance and the facts read up close. Colour is never decoration: a line colour only appears on its own line, its sign, its legend badge and its hover. The world rejects the dark developer portfolio with neon glow, gradients and glass, the centred SaaS hero over an icon-tile grid, pill badges, and motion that competes with reading.\n\n(Qualitative language derived from the direction contract and the shipped build; no user confirmation round was available in this pass.)",
+    "keyCharacteristics": [
+      "Cool signage-white ground with near-black ink; no tints, no gradients, no shadows.",
+      "Five saturated line colours, one per section, numbered 1 to 5 in the nav legend.",
+      "Thick rounded strokes with identical white stops ringed in ink.",
+      "Route signs as section headings: a coloured rounded rectangle with a white number badge.",
+      "One solid ink object, the terminus sign, always a mailto.",
+      "Overpass at 800 to 900 for names and headings, Overpass Mono for dates."
+    ],
+    "rules": [
+      {
+        "name": "The Own Line Rule",
+        "body": "Each line colour belongs to one section. It appears only on that section's sign, legend badge, stroke and hover; it never tints a background or decorates another section.",
+        "section": "colors"
+      },
+      {
+        "name": "The Yellow Carries Ink Rule",
+        "body": "Text and badges on Contact Yellow are always ink, never white. Every other line colour carries white text.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Solid Ink Rule",
+        "body": "The only solid ink fill on the page is the terminus sign. Ink otherwise appears as text, 2px rules and stop rings.",
+        "section": "colors"
+      },
+      {
+        "name": "The Timetable Rule",
+        "body": "Overpass Mono is only for dates. Nothing else is set in mono.",
+        "section": "typography"
+      },
+      {
+        "name": "The Heavy Names Rule",
+        "body": "Proper names (people, employers, stations, projects) are set at 800 or 900. Descriptions stay at 400.",
+        "section": "typography"
+      },
+      {
+        "name": "The Printed Map Rule",
+        "body": "Surfaces never lift. If something needs emphasis it gets a line colour, weight or the terminus sign, not a shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** give every new section its own line: a numbered route sign, a legend badge, and a 12px stroke with 40px ink-ringed stops.",
+      "**Do** keep white text on red, green, purple, blue and ink, and ink text on yellow.",
+      "**Do** set dates in Overpass Mono 0.875rem in Timetable Grey, above the item they date.",
+      "**Do** make the terminus sign the only solid ink fill, and always point it at the email address.",
+      "**Do** keep motion to the line drawing in (1.1s, ease-out) and small hover shifts, and honour reduced motion.",
+      "**Do** separate structural regions with 2px ink rules rather than tinted panels."
+    ],
+    "donts": [
+      "**Don't** use a dark ground with neon glow, gradients or glass.",
+      "**Don't** use a centred hero over a card grid, icon-tile grids, pill badges or stock CTAs.",
+      "**Don't** add box shadows; the map is printed flat.",
+      "**Don't** use a line colour outside its own section, or as a background tint.",
+      "**Don't** use motion that loops, bounces or competes with reading."
+    ]
+  }
+}

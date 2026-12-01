@@ -1,36 +1,17 @@
-<section
-	class="py-16 sm:py-20 border-t border-white/10 px-2 sm:px-0"
-	aria-labelledby="education-title"
->
-	<div class="max-w-3xl">
-		<p id="education-title" class="section-label">Education</p>
+<section id="education" class="pt-24 sm:pt-32" aria-labelledby="education-title">
+	<h2 id="education-title" class="line-sign bg-line-purple"><span class="line-num">3</span>Education</h2>
 
-		<div class="space-y-8">
-			<div class="edu-row">
-				<span class="edu-date">2016–2018</span>
-				<div>
-					<h3 class="text-white font-medium">MSc. Interaction Design</h3>
-					<p class="text-gray-300 text-sm mt-1">Chalmers University of Technology</p>
-				</div>
-			</div>
+	<ol class="route pt-12 space-y-10 [--line:theme(colors.line-purple)]">
+		<li class="pt-1">
+			<p class="font-mono text-sm text-ink-soft">2016–2018</p>
+			<h3 class="mt-1 text-2xl font-black tracking-tight">MSc. Interaction Design</h3>
+			<p class="font-semibold">Chalmers University of Technology</p>
+		</li>
 
-			<div class="edu-row">
-				<span class="edu-date">2013–2016</span>
-				<div>
-					<h3 class="text-white font-medium">BSc. Software Engineering</h3>
-					<p class="text-gray-300 text-sm mt-1">Chalmers University of Technology</p>
-				</div>
-			</div>
-		</div>
-	</div>
+		<li class="pt-1">
+			<p class="font-mono text-sm text-ink-soft">2013–2016</p>
+			<h3 class="mt-1 text-2xl font-black tracking-tight">BSc. Software Engineering</h3>
+			<p class="font-semibold">Chalmers University of Technology</p>
+		</li>
+	</ol>
 </section>
-
-<style>
-	.edu-row {
-		@apply flex flex-col sm:flex-row gap-2 sm:gap-8;
-	}
-
-	.edu-date {
-		@apply text-gray-400 text-sm shrink-0 sm:w-28 pt-0.5;
-	}
-</style>
