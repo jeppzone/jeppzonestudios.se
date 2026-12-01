@@ -15,7 +15,7 @@
 <header class="fixed top-0 left-0 right-0 z-50 border-b-2 border-ink bg-ground">
 	<nav class="mx-auto max-w-7xl px-4 sm:px-8 lg:px-12 h-16 flex items-center justify-between">
 		<a href="/" class="flex items-center gap-2.5 font-extrabold text-lg tracking-tight">
-			<img src="/favicon.ico" alt="" class="w-7 h-7 rounded-md" />
+			<img src="/logo.svg" alt="" class="h-8 w-6" />
 			Jeppzone Studios
 		</a>
 

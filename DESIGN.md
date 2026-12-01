@@ -236,7 +236,7 @@ Everything is rounded the way transit signage is: strokes and stops are fully ro
 ## Components
 
 ### Navigation (line legend)
-Reads as a map legend. A fixed bar on the ground colour with a 2px ink bottom rule: favicon and "Jeppzone Studios" wordmark (800, 1.125rem) at left, and from 1024px five legend items at right, each a 28px line badge followed by the section name (600). Hover underlines the label. Below 1024px a 40px menu button opens a list of the same items under a 2px ink rule.
+Reads as a map legend. A fixed bar on the ground colour with a 2px ink bottom rule: logo and "Jeppzone Studios" wordmark (800, 1.125rem) at left, and from 1024px five legend items at right, each a 28px line badge followed by the section name (600). Hover underlines the label. Below 1024px a 40px menu button opens a list of the same items under a 2px ink rule.
 
 ### Line badge
 A 28px rounded square (6px) in the line colour with the line number in white (ink on yellow), weight 900. Inside a route sign it inverts to a 32px white badge with an ink number.
@@ -255,6 +255,9 @@ The whole stop is the link. Title in 900 with a 20px north-east arrow; on hover 
 
 ### Email address
 The contact address set large (900, -0.03em) with a 5px Contact Yellow underline offset 0.15em; on hover the underline turns ink.
+
+### Logo
+A J drawn as a line: a stop with an ink ring at the top, then a rounded stroke that runs down and bends left. On the page (`static/logo.svg`) it is a red line straight on the ground, so it never reads as a legend badge. As the favicon and app icon (`static/favicon.svg`, `favicon.ico`, `apple-touch-icon.png`) the line is white on a red rounded square, because browser tabs and home screens need their own background.
 
 ## Do's and Don'ts
 
